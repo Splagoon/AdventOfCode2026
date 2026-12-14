@@ -11,6 +11,7 @@
   "iterex": {:hex, :iterex, "0.1.2", "58f9b9b9a22a55cbfc7b5234a9c9c63eaac26d276b3db80936c0e1c60355a5a6", [:mix], [], "hexpm", "2e103b8bcc81757a9af121f6dc0df312c9a17220f302b1193ef720460d03029d"},
   "libgraph": {:hex, :libgraph, "0.16.0", "3936f3eca6ef826e08880230f806bfea13193e49bf153f93edcf0239d4fd1d07", [:mix], [], "hexpm", "41ca92240e8a4138c30a7e06466acc709b0cbb795c643e9e17174a178982d6bf"},
   "nimble_parsec": {:hex, :nimble_parsec, "1.4.2", "8efba0122db06df95bfaa78f791344a89352ba04baedd3849593bfce4d0dc1c6", [:mix], [], "hexpm", "4b21398942dda052b403bbe1da991ccd03a053668d147d53fb8c4e0efe09c973"},
+  "priority_queue": {:hex, :priority_queue, "1.1.0", "78827c8b3a3ef42f6fa9ae871938697562ec225e614c3be1b61b179cb56f01f5", [:mix], [], "hexpm", "2d07500bc4918223d1ccc8af1a4d18dc025a968df3a27cd14a767b201c848739"},
   "type_check": {:hex, :type_check, "0.13.7", "33eb757336d6a0414a23e4319f38d02aaded41fb944a25239cce33186f2c9ec2", [:mix], [{:castore, "~> 1.0", [hex: :castore, repo: "hexpm", optional: false]}, {:credo, "~> 1.5", [hex: :credo, repo: "hexpm", optional: true]}, {:stream_data, "~> 1.0", [hex: :stream_data, repo: "hexpm", optional: true]}], "hexpm", "bfb847345f025291f5c2301aa111090df171279a4f7d1f6bc0ec155b0437c712"},
   "zee3": {:hex, :zee3, "0.6.0", "b7956e00ca2d651674319461344e8313dc8a215bc4557b8b24d5028ffba43dd4", [:mix], [{:nimble_parsec, "~> 1.3", [hex: :nimble_parsec, repo: "hexpm", optional: false]}], "hexpm", "dd59a54ef7407e4cbdce98dcac2c2f64c6594281cda849667bbf834ad351a5e5"},
 }

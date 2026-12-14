@@ -21,7 +21,8 @@ defmodule Advent2026.MixProject do
   # Run "mix help deps" to learn about dependencies.
   defp deps do
     [
-      {:zee3, "~> 0.6.0"}
+      {:zee3, "~> 0.6.0"},
+      {:priority_queue, "~> 1.1"}
     ]
   end
 end
